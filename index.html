@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Memorial Archive of Kaiya Khal LP School (1977–2022), UDISE Code 18220447602, Dhalgram-3, R.K. Nagar, Karimganj, Assam." />
+  <title>Kaiya Khal LP School (1977–2022) | Official Memorial Archive</title>
+  <style>
+    :root {
+      --primary: #163a2c;
+      --primary-mid: #235340;
+      --accent: #b68d40;
+      --accent-soft: #f5efe2;
+      --bg: #f4f3ee;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5a625e;
+      --border: #e3e0d6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--primary);
+      line-height: 1.3;
+    }
+
+    /* Sticky Top Navigation */
+    nav {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 12px 20px;
+    }
+
+    .nav-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .brand {
+      font-family: Georgia, serif;
+      font-weight: bold;
+      font-size: 1.05rem;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(145deg, #123024 0%, #1f4d3b 55%, #2b634c 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 58px 20px 76px;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .hero-pills {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #f7f3ea;
+      font-size: 0.78rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      color: #ffffff;
+      font-size: 2.35rem;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+
+    .hero-sub {
+      max-width: 650px;
+      margin: 0 auto;
+      color: #dce8e2;
+      font-size: 1.05rem;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 940px;
+      margin: -36px auto 52px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 6px 24px rgba(18, 48, 36, 0.06);
+      border: 1px solid var(--border);
+    }
+
+    .section-heading {
+      font-size: 1.45rem;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #edf2ef;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-heading::before {
+      content: "";
+      width: 5px;
+      height: 22px;
+      background: var(--accent);
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    /* Featured Hero Photo */
+    .featured-photo-wrap {
+      margin-bottom: 24px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #faf9f5;
+    }
+
+    .featured-photo-wrap img {
+      width: 100%;
+      max-height: 430px;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .featured-caption {
+      padding: 10px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: #faf9f5;
+    }
+
+    p + p {
+      margin-top: 14px;
+    }
+
+    /* Tribute Box */
+    .tribute-card {
+      background: linear-gradient(to right, #fbf9f3, #f6f2e6);
+      border: 1px solid #e5dcc4;
+      border-left: 5px solid var(--accent);
+      border-radius: 10px;
+      padding: 24px;
+    }
+
+    .tribute-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #8c6a2b;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .tribute-card h3 {
+      font-size: 1.38rem;
+      margin-bottom: 4px;
+    }
+
+    .tribute-role {
+      font-weight: 600;
+      color: var(--primary-mid);
+      margin-bottom: 10px;
+      font-size: 0.96rem;
+    }
+
+    .tribute-date {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px solid #e2d8be;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    /* Official Record Grid */
+    .record-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    .record-item {
+      background: #f8f9f7;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .record-item .label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .record-item .value {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.02rem;
+    }
+
+    /* Timeline */
+    .timeline {
+      border-left: 2px solid var(--primary-mid);
+      margin-left: 8px;
+      padding-left: 22px;
+    }
+
+    .timeline-step {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .timeline-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-step::before {
+      content: "";
+      position: absolute;
+      left: -28px;
+      top: 6px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid #ffffff;
+    }
+
+    .timeline-step h4 {
+      color: var(--primary);
+      font-size: 1rem;
+      margin-bottom: 3px;
+    }
+
+    .timeline-step p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* Photo Archive Gallery */
+    .gallery-intro {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .photo-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #faf9f5;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .photo-meta {
+      padding: 12px 14px;
+    }
+
+    .photo-title {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .photo-date {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Fullscreen Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 22, 18, 0.92);
+      z-index: 999;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 95%;
+      max-height: 80vh;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .lightbox-caption {
+      color: #f2efe9;
+      margin-top: 12px;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 24px;
+      color: #ffffff;
+      font-size: 2rem;
+      cursor: pointer;
+      background: none;
+      border: none;
+      line-height: 1;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 26px 16px 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--primary);
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      .card {
+        padding: 22px 18px;
+      }
+      .nav-links {
+        gap: 12px;
+        font-size: 0.84rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="brand"><span class="brand-dot"></span> Kaiya Khal LP School</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#tribute">Head Teacher</a>
+        <a href="#records">School Record</a>
+        <a href="#gallery">Photo Archive</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-pills">
+      <span class="pill">1977 – 2022 • In Loving Memory</span>
+      <span class="pill">UDISE: 18220447602</span>
+    </div>
+    <h1>Kaiya Khal LP School</h1>
+    <p class="hero-sub">
+      Dhalgram-3, R.K. Nagar, Karimganj, Assam, India — Honoring 45 Years of Foundational Education &amp; Community Legacy
+    </p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- About & Featured Photo -->
+    <section id="about" class="card">
